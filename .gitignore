@@ -1,0 +1,18 @@
+# Dependências
+node_modules/
+.expo/
+
+# Credenciais — NUNCA commitar
+backend/firebase-key.json
+backend/firebase-key-antigo.json
+*.env
+.env.*
+
+# Build
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
